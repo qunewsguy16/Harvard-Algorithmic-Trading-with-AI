@@ -1,2 +1,6 @@
 .env
 
+
+# reactive-loop run folders and Python caches
+reactive_runs/
+__pycache__/
