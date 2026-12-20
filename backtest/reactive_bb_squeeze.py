@@ -73,9 +73,8 @@ KNOBS = {
 }
 BASELINE = {k: getattr(BBSqueezeADX, k) for k in NAMES}
 
-GOAL = ("EXAMPLE, confirm or replace before an agent run: BBSqueezeADX on BTC 6h bars with its settings adapted "
-        "window by window; judged by the return and max drawdown of the final policy on the held-out last 20 "
-        "percent of the data, against the class defaults")
+GOAL = ("BB squeeze + ADX on BTC 6h bars, settings adapted window by window; judged by the held-out return and "
+        "max drawdown of the final policy against the class defaults")  # confirmed by the owner 2026-12-18
 FACTS = (f"Each step is one {WINDOW}-bar (60-day) window of BTC 6h bars, in time order from {_df.index[0]:%Y-%m}; "
          f"the policy proposes settings before the window is seen. Cash {CASH}, commission {COMMISSION}. obs "
          "holds the window's buy-and-hold return (the market regime), trades, drawdown and win rate.")
